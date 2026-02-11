@@ -1,2 +1,1 @@
-panda3d
-pybullet
+# No external dependencies required.
