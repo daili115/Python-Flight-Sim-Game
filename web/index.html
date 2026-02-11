@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Flight Sim - Web 版</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <h1>Flight Sim Web</h1>
+      <p>速度: <span id="speed">0</span> m/s</p>
+      <p>高度: <span id="altitude">1000</span> m</p>
+      <p>油门: <span id="throttle">50</span>%</p>
+      <p>姿态: Pitch <span id="pitch">0</span>° / Roll <span id="roll">0</span>° / Yaw <span id="yaw">0</span>°</p>
+      <p class="hint">W/S 俯仰 · A/D 滚转 · Q/E 偏航 · Shift/Ctrl 油门 · R 重置</p>
+    </div>
+
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+    <script src="game.js"></script>
+  </body>
+</html>

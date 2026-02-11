@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0b1020;
+  color: #fff;
+  font-family: 'Segoe UI', 'PingFang SC', sans-serif;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.hud {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  background: rgba(8, 13, 33, 0.72);
+  border: 1px solid rgba(152, 214, 255, 0.4);
+  border-radius: 8px;
+  padding: 10px 14px;
+  min-width: 310px;
+  backdrop-filter: blur(4px);
+}
+
+.hud h1 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #8fd3ff;
+}
+
+.hud p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hint {
+  margin-top: 8px;
+  color: #d0e7ff;
+  opacity: 0.85;
+}
